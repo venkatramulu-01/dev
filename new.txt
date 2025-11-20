@@ -1,3 +1,9 @@
+
+
+12->  https://github.com/Srivaishnavi08/tests
+
+w9-> https://github.com/shiv4j/kube 
+
 git clone repo
 git branch
 git branch feature
@@ -5,3 +11,9 @@ git checkout feature
 git add .
 git commit -m "mess"
 git push -u origin feature 
+
+
+
+kubectl version
+kubectl config get-contexts
+kubectl get nodes

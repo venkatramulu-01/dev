@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Event Registration Form</title>
+</head>
+<body>
+
+  <h2>Event Registration Form</h2>
+
+  <form onsubmit="register(event)">
+    <label>Name:</label><br>
+    <input type="text" id="name" required><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" id="email" required><br><br>
+
+    <label>Phone:</label><br>
+    <input type="text" id="phone" required><br><br>
+
+    <label>Event:</label><br>
+    <select id="event">
+      <option value="Tech Talk">Tech Talk</option>
+      <option value="Workshop">Workshop</option>
+      <option value="Seminar">Seminar</option>
+    </select><br><br>
+
+    <button type="submit">Register</button>
+  </form>
+
+  <script>
+    function register(e) {
+      e.preventDefault();   
+
+      let name = document.getElementById("name").value;
+      let email = document.getElementById("email").value;
+      let phone = document.getElementById("phone").value;
+      let eventName = document.getElementById("event").value;
+
+      alert("Registration Successful!\n\n" +
+            "Name: " + name + "\n" +
+            "Email: " + email + "\n" +
+            "Phone: " + phone + "\n" +
+            "Event: " + eventName);
+    }
+  </script>
+</body>
+</html>
